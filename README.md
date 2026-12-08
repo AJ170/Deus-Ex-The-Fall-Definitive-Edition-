@@ -35,7 +35,7 @@ Newly Created Folder
 ```
 3. Open a command prompt in that folder and run:     
 
-`./xdelta3 -d -B 536870912 -s resources.assets DXFallData.xdelta DXFallData.zip`
+`./xdelta3 -d -B 1073741824 -s resources.assets DXFallData.xdelta DXFallData.zip`
 
 4. Extract `DXFallData.zip` and copy the "Media" folder into `ux0:app/DXTF00001/`
 and merge with the existing files
