@@ -15,9 +15,11 @@ Credit to Eidos Interactive Corp. for making the game.
 
 ## Installation
 
-Install NoTrpDRM and DMR plugins
+Install NoTrpDRM and DMR plugins.
+
 https://github.com/Rinnegatamante/NoTrpDrm
 https://github.com/GrapheneCt/DMR
+
 
 No VPK is provided directly. Release contains an xdelta patch that must be
 applied to your own copy of the original games resources.assets file.
