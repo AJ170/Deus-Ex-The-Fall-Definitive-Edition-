@@ -1,0 +1,8 @@
+Vita3K guide
+
+Install latest version of Vita3K
+
+add an empty text file to the games data folder like this
+ux0:data/DXFall/dmr_skip.txt
+
+enjoy
