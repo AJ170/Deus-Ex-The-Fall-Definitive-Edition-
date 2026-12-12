@@ -15,11 +15,11 @@ Credit to Eidos Interactive Corp. for making the game.
 
 ## Installation
 
-Install NoTrpDRM and DMR plugins.
+Install NoTrpDRM, DMR, & UnityTweaks plugins.
 
-NoTrpDrm - https://github.com/Rinnegatamante/NoTrpDrm
-DMR - https://github.com/GrapheneCt/DMR
-UnityTweaks - https://github.com/Rinnegatamante/UnityTweaks
+NoTrpDrm - https://github.com/Rinnegatamante/NoTrpDrm  
+DMR - https://github.com/GrapheneCt/DMR  
+UnityTweaks - https://github.com/Rinnegatamante/UnityTweaks  
 
 config.txt should look a little like this:
 ```
