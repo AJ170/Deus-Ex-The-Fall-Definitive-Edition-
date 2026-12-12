@@ -17,15 +17,27 @@ Credit to Eidos Interactive Corp. for making the game.
 
 Install NoTrpDRM and DMR plugins.
 
-https://github.com/Rinnegatamante/NoTrpDrm
-https://github.com/GrapheneCt/DMR
+NoTrpDrm - https://github.com/Rinnegatamante/NoTrpDrm
+DMR - https://github.com/GrapheneCt/DMR
+UnityTweaks - https://github.com/Rinnegatamante/UnityTweaks
 
+config.txt should look a little like this:
+```
+*main
+ux0:tai/NoTrpDrm.suprx
+
+*KERNEL
+ux0:tai/DMR.skprx
+
+*DXTF00001
+ux0:tai/UnityTweaks.suprx
+```
 
 No VPK is provided directly. Release contains an xdelta patch that must be
 applied to your own copy of the original games resources.assets file.
 You must own the game on Steam and obtain the resources.assets file from the Steam directory. (SteamLibrary\steamapps\common\Deus Ex The Fall\DeusEx_steam_Data)
 
-1. Install `DXFall_v1.0-stub.vpk` on your Vita with VitaShell or VitaDB
+1. Install `DXFall_v1.1-stub.vpk` on your Vita with VitaShell or VitaDB
 2. Download [xdelta3](https://github.com/jmacd/xdelta) ([Windows builds here](https://github.com/jmacd/xdelta-gpl/releases)) and put `xdelta3.exe`, the resources.assets file and `DXFallData.xdelta` in the same folder
 ```
 Newly Created Folder
